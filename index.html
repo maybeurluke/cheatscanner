@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Stable CheatScanner: check a PC for Minecraft cheats</title>
+<meta name="description" content="Free Windows app for Minecraft server staff. Send a suspected player a code, they run the scan, and you get the results.">
+<link rel="canonical" href="https://cheatscanner.net/"><link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website"><meta property="og:url" content="https://cheatscanner.net/"><meta property="og:title" content="Stable CheatScanner"><meta property="og:description" content="Check a suspected player’s PC for Minecraft cheats."><meta property="og:image" content="https://cheatscanner.net/img/share.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c0809">
+</head><body>
+<header><div class="wrap"><img src="img/logo.png" alt="" width="48" height="48"><div class="name">Stable <span>CheatScanner</span></div><nav aria-label="Page"><a href="#how">How it works</a><a href="#detects">What it detects</a><a href="#players">For players</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap">
+  <div class="pitch"><h1>Check a suspected player’s PC for Minecraft cheats</h1>
+  <div><p>Send the player a code. They run the scan and agree to share it, and the results come back to you.</p>
+  <a class="btn" href="https://github.com/maybeurluke/cheatscanner/releases/download/v1.3.1/Stable-CheatScanner-1.3.1.exe">Download for Windows<small>Free, version 1.3.1, 75 MB</small></a></div></div>
+  <img class="shot" src="img/results.webp" width="2000" height="1200" alt="Results in the app. The heading says Cheats found, and two mods are listed: Wurst Client and a stun slam mod, both installed in Prism Launcher." fetchpriority="high">
+</div></div>
+<div class="note"><p>Real app, example player and mods.</p></div>
+
+<section id="how"><div class="wrap"><h2>How a scan works</h2><p class="lead">You and the player use the same app. There is no sign-up.</p>
+  <div class="step"><div><h3>You create a code</h3><p>Open Request a scan, enter your server’s name and press Create code. Send the code to the player with a link to this page.</p><p>Each code works once and expires after 24 hours.</p></div><img class="shot" src="img/code.webp" width="1960" height="1440" loading="lazy" alt="The Request a scan page with a new code for a player called Steve_123."></div>
+  <div class="step"><div><h3>The player enters it and agrees</h3><p>Before anything starts, the app shows who gets the results and lists exactly what will be sent.</p><p>They should keep Minecraft open, so the running game can be checked too.</p></div><img class="shot" src="img/player.webp" width="1960" height="1200" loading="lazy" alt="The player’s view. It says results will be sent to Oak SMP staff, lists what is sent, and asks the player to agree."></div>
+  <div class="step"><div><h3>You get the results</h3><p>They appear in your list while Request a scan is open. You see the verdict, every flagged file with the reason, and every mod that was checked.</p><p>Results wait for up to 7 days if you are away.</p></div><img class="shot" src="img/mods.webp" width="1960" height="1500" loading="lazy" alt="The list of all mods checked. Two are marked Cheat, Freecam is marked Server rules, and the rest say Nothing found."></div>
+</div></section>
+
+<section id="detects" class="detects"><div class="wrap"><h2>What it detects</h2><p class="lead">It looks inside each mod’s code as well as its name, so renaming the file does not hide a cheat.</p>
+  <dl class="rows">
+    <div><dt>Auto attribute swap</dt><dd>Changes the held item by itself around an attack.</dd><dd class="lv">Cheat</dd></div>
+    <div><dt>Auto stun slam</dt><dd>Switches between axe and mace by itself around an attack.</dd><dd class="lv">Cheat</dd></div>
+    <div><dt>Auto shield breaker</dt><dd>Switches to an axe by itself when the target is blocking.</dd><dd class="lv">Cheat</dd></div>
+    <div><dt>Kill aura</dt><dd>Loops over nearby entities and attacks them.</dd><dd class="lv">Cheat</dd></div>
+    <div><dt>Trigger bot</dt><dd>Attacks what the crosshair is on once the cooldown is ready.</dd><dd class="lv">Cheat</dd></div>
+    <div><dt>Auto crystal and auto anchor</dt><dd>Places, breaks or sets off crystals and anchors by itself.</dd><dd class="lv">Cheat</dd></div>
+    <div><dt>Auto totem</dt><dd>Finds totems and moves them by itself.</dd><dd class="lv">Cheat</dd></div>
+    <div><dt>Auto jump reset</dt><dd>Jumps by itself when the player is hit, to reduce knockback.</dd><dd class="lv">Cheat</dd></div>
+    <div><dt>Automatic clicking</dt><dd>Attacks without the player clicking.</dd><dd class="lv r">Server rules</dd></div>
+    <div><dt>Freecam and totem swap keys</dt><dd>Allowed on some servers and banned on others.</dd><dd class="lv r">Server rules</dd></div>
+    <div><dt>Possible aim assist</dt><dd>Reads nearby entities and turns something. Some camera mods do this too.</dd><dd class="lv c">Check</dd></div>
+    <div><dt>Knockback, movement and fast place</dt><dd>Signs of blocked knockback, fake movement or a changed use delay.</dd><dd class="lv c">Check</dd></div>
+  </dl>
+  <div class="proof"><div><h3>Every flag comes with its reason</h3><p class="muted">Open a result to see what matched and where the file is. “Server rules” and “Check” are for you to judge. They are not proof of cheating.</p></div><img class="shot" src="img/evidence.webp" width="1960" height="820" loading="lazy" alt="An opened result for a stun slam mod, showing the matched mod ID, mod name, file name and folder."></div>
+  <div class="two">
+    <div><h3>Known cheat clients</h3><p class="muted">It has signatures for Wurst, Doomsday, Meteor, Grim Client, LiquidBounce, Aristois, BleachHack, RusherHack, Future, Impact, KAMI, ThunderHack, Novoline, Prestige, Argon, Krypton, Vape, Xenon, Raven B, Sigma, Rise and more, plus X-ray, ESP, reach and scaffold mods.</p><p class="muted">Cheats change often, so a new or private one can be missed.</p></div>
+    <div><h3>Where it looks</h3><ul>
+      <li><b>Mods folders</b> in Minecraft Launcher, CurseForge, Modrinth App, Prism, MultiMC, PolyMC, ATLauncher, GDLauncher, Lunar, Feather, TLauncher, Technic and Stable Client</li>
+      <li><b>The running game</b>, for clients injected into it</li>
+      <li><b>Deleted and past cheats</b> in game logs, the Recycle Bin and Windows run history</li>
+      <li><b>Browser history</b>, only if the player ticks it, and only for known cheat sites and downloads</li></ul></div>
+  </div>
+</div></section>
+
+<section id="players"><div class="wrap"><h2>Were you asked to run this?</h2><p class="lead">You can say no. Only continue if you know the person who sent the code.</p>
+  <div class="two">
+    <div><h3>What the staff member receives</h3><ul><li>The verdict and the time of the scan</li><li>Names, locations and evidence of flagged items</li><li>The list of all mods checked, with their locations</li><li>Signs of cheats in game logs, the Recycle Bin and Windows history, if that option is on</li><li>What was checked and what was skipped</li></ul></div>
+    <div><h3>How your results are handled</h3><ul><li>Without a code, the scan is offline and sends nothing.</li><li>With a code, results are encrypted on your PC. Only the person who made the code can open them.</li><li>They are deleted from our server once received, or after 7 days.</li><li>Your Windows user name is removed from file locations.</li><li>The app does not install anything or delete your files.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="get"><div class="wrap two">
+  <div><h2>Download Stable CheatScanner</h2><p class="lead">For Windows 10 and 11, 64-bit. Open the file to run it. Nothing to install.</p><a class="btn" href="https://github.com/maybeurluke/cheatscanner/releases/download/v1.3.1/Stable-CheatScanner-1.3.1.exe">Download for Windows<small>Version 1.3.1, 75 MB</small></a></div>
+  <div><h3>If Windows shows a warning</h3><p>The app is not code signed yet, so Windows may say “Windows protected your PC”. If you downloaded it from this page, choose More info, then Run anyway.</p><p>To check your copy, its SHA-256 should be:<br><code>7c711f1fa65e16820d3323fa926a5da784f568f623c0a792e4bd075ae9d3b65a</code></p>
+  <h3>A scan is evidence, not proof</h3><p>Players control their own PC, so results can be faked. Watching the scan over screen share is stronger.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Stable CheatScanner is made by Stable.</p><p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p></div></footer>
+</body></html>
